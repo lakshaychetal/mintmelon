@@ -1,0 +1,2 @@
+Contact: mailto:hello@mintmelon.com
+Policy: https://www.example.com/security
